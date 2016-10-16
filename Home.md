@@ -1,6 +1,6 @@
 # Tips
 
-## Prevent AuthComponent to use its own flash key "auth":
+## Prevent AuthComponent to use its own "auth" flash key 
 ```php
 $this->loadComponent('Auth', 
     ['flash' => ['key' => 'flash', 'element' => 'error']]);
