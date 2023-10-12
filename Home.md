@@ -2,7 +2,7 @@
 
 | Flash plugin | branch | CakePHP core | PHP min |
 | --- | --- |  --- | --- |
-| 1.x | cake3 | 3.8+ | PHP 5.6 |
+| 1.x [EOL] | cake3 | 3.8+ | PHP 5.6 |
 | 2.x | master | 4.0+ | PHP 7.2 |
 
 
